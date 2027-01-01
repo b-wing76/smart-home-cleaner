@@ -1,0 +1,83 @@
+<!doctype html>
+<!-- Copyright (c) 2027 Bjoern Fluegel | Freeware; see LICENSE.md and NOTICE.md. -->
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Smart Home Cleaner - Help / Installation</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="brand"><img class="mark" alt="" src="icons/icon128.png"><div><h1>Smart Home Cleaner</h1><p>Help / Installation</p></div></div><div class="header-actions"><a class="header-link" href="dashboard.html">Cleaner</a><a class="button support-header" href="https://paypal.me/bjoernfluegel" target="_blank" rel="noopener noreferrer">PayPal support</a><span class="version">Version 1.3</span></div></header>
+<main class="guide">
+  <nav class="guide-nav" aria-label="Languages"><a href="#de">Deutsch</a><a href="#en">English</a></nav>
+  <section class="panel" id="de">
+    <h2>Deutsch: Installation und Bedienung</h2>
+    <p>Smart Home Cleaner ist eine kostenlose, unabhaengige Erweiterung, um unerwuenschte Alexa-Smart-Home-Geraete gesammelt zu entfernen.</p>
+    <h3>1. Installation in Chrome oder Edge</h3>
+    <ol>
+      <li>Das ZIP-Paket aus der Projektseite herunterladen und komplett entpacken.</li>
+      <li>Unter Windows optional <code>Setup_Chrome.bat</code> oder <code>Setup_Edge.bat</code> starten. Alternativ in die Adresszeile <code>chrome://extensions</code> oder <code>edge://extensions</code> eingeben.</li>
+      <li>Den Entwicklermodus einschalten und <strong>Entpackte Erweiterung laden</strong> bzw. <strong>Entpackt laden</strong> waehlen.</li>
+      <li>Den Ordner <code>extension</code> mit der Datei <code>manifest.json</code> auswaehlen. Nicht die ZIP-Datei selbst auswaehlen.</li>
+      <li>Ueber das Erweiterungssymbol Smart Home Cleaner for Alexa starten. Der Ordner muss am selben Ort bleiben, solange die Erweiterung installiert ist.</li>
+    </ol>
+    <h3>2. Geraete laden</h3>
+    <ol>
+      <li>Die passende Region auswaehlen, fuer Deutschland zuerst Deutschland.</li>
+      <li><strong>Amazon oeffnen</strong> anklicken. Bei Bedarf direkt auf der Amazon-Seite anmelden; eine JSON-Anzeige ist normal.</li>
+      <li>Den Amazon-Tab offen lassen, zum Cleaner zurueckkehren und <strong>Geraete laden</strong> anklicken.</li>
+      <li>Wenn die Region nicht funktioniert, als Alternative Europa (Layla) auswaehlen und die Anmeldung wiederholen.</li>
+    </ol>
+    <h3>3. Pruefen und entfernen</h3>
+    <ol>
+      <li>Nach Geraetename, Hersteller oder Status suchen. Nicht erreichbare Eintraege werden zuerst angezeigt. Fuer andere Eintraege <strong>Alle Geraete</strong> auswaehlen.</li>
+      <li>Einzelne Checkboxen oder die Sammelauswahl verwenden. Geschuetzte Eintraege bleiben gesperrt. Gleiche Namen sind nur Hinweise, keine sichere Duplikaterkennung.</li>
+      <li>Optional das Inventar zur Referenz exportieren; es ist keine wiederherstellbare Sicherung.</li>
+      <li><strong>Auswahl pruefen &amp; entfernen</strong> anklicken. Die Vorschau kontrollieren und <code>DELETE</code> eingeben. Erst dann bestaetigen.</li>
+      <li>Das Loeschprotokoll pruefen. <strong>Nicht mehr gelistet</strong> bedeutet: Das Geraet fehlt bei der erneuten Abfrage. Die Alexa-App schliessen, neu oeffnen und aktualisieren.</li>
+    </ol>
+    <h3>4. Wenn etwas nicht funktioniert</h3>
+    <ul>
+      <li><strong>Keine Geraete gefunden:</strong> Amazon-Anmeldung, Region und Filter pruefen. Der Amazon-Tab muss im selben Browserprofil offen bleiben.</li>
+      <li><strong>Geraet nicht auswaehlbar:</strong> Die Hinweisspalte lesen. Fehlende/mehrdeutige IDs sowie erkennbare Amazon-Geraete und Szenen sind geschuetzt.</li>
+      <li><strong>Geraet taucht erneut auf:</strong> Alexa kann es erneut erkennen, solange die urspruengliche Integration es meldet.</li>
+      <li><strong>Update:</strong> Neue Dateien in denselben Ordner entpacken, in der Erweiterungsverwaltung auf Neu laden klicken, den alten Cleaner-Tab schliessen und erneut starten.</li>
+    </ul>
+    <p>Teste die Bedienung mit <strong>Demo</strong>, ohne echte Geraete zu entfernen. Das Tool verwendet nicht offiziell dokumentierte Amazon-Schnittstellen. Aenderungen durch Amazon sind moeglich; entfernte Geraete koennen nicht automatisch wiederhergestellt werden.</p>
+    <p>Der PayPal-Link ist jederzeit sichtbar. Eine Unterstuetzung ist freiwillig und schaltet keine Funktionen frei.</p>
+  </section>
+  <section class="panel" id="en" lang="en">
+    <h2>English: Installation and usage</h2>
+    <p>Smart Home Cleaner is a free, independent browser extension to review and bulk-remove selected Alexa smart-home entries.</p>
+    <h3>1. Install in Chrome or Edge</h3>
+    <ol>
+      <li>Download the ZIP package from the project page and extract the entire archive.</li>
+      <li>On Windows, optionally run <code>Setup_Chrome.bat</code> or <code>Setup_Edge.bat</code>. Alternatively, type <code>chrome://extensions</code> or <code>edge://extensions</code> into the browser address bar.</li>
+      <li>Enable Developer mode and click <strong>Load unpacked</strong>.</li>
+      <li>Select the <code>extension</code> folder containing <code>manifest.json</code>, not the ZIP file.</li>
+      <li>Launch Smart Home Cleaner for Alexa from the extensions menu. Keep the extension folder in the same location.</li>
+    </ol>
+    <h3>2. Load devices</h3>
+    <ol>
+      <li>Choose your Amazon region and click <strong>Open Amazon</strong>.</li>
+      <li>Sign in on Amazon if required. A JSON page is normal.</li>
+      <li>Keep the Amazon tab open in the same browser profile. Return to Cleaner and click <strong>Load devices</strong>.</li>
+      <li>If the region fails, try another supported region, for example Europe (Layla).</li>
+    </ol>
+    <h3>3. Review and remove</h3>
+    <ol>
+      <li>Search and filter by name, manufacturer or reachability. Choose <strong>All devices</strong> if the default Unreachable filter is too narrow.</li>
+      <li>Select individual devices or use the visible-device selection buttons. Protected items cannot be selected. Matching names are only hints.</li>
+      <li>Optionally export your inventory for reference. It is not a restorable backup.</li>
+      <li>Click <strong>Review &amp; remove selection</strong>, check every selected device and type <code>DELETE</code> before confirming.</li>
+      <li>Read the removal log. <strong>No longer listed</strong> means the device was absent from the verification response. Refresh the Alexa mobile app afterwards.</li>
+    </ol>
+    <h3>4. Troubleshooting</h3>
+    <ul>
+      <li><strong>No devices:</strong> check sign-in, region, filters and whether the Amazon tab is open.</li>
+      <li><strong>Cannot select an item:</strong> check the Note column. Entries with invalid/ambiguous IDs, recognizable Amazon hardware and scenes are protected.</li>
+      <li><strong>Device reappears:</strong> an active smart-home integration can announce it again.</li>
+      <li><strong>Update:</strong> replace the old files in the same folder, click Reload on the extensions page, close the old Cleaner tab, and launch the extension again.</li>
+    </ul>
+    <p>Use Demo to explore the interface without accessing Amazon or removing real devices. The tool uses undocumented interfaces that may change. Devices cannot be automatically restored. Removing an entry may affect groups or routines.</p>
+    <p>The PayPal support link is always available, but completely optional. All features remain free.</p>
+  </section>
+<p class="legal">Copyright (c) 2027 Bjoern Fluegel | Freeware | Independent project / Unabhaengiges Projekt</p>
+</main>
+</body></html>

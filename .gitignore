@@ -1,0 +1,10 @@
+# Never commit real device inventory or removal logs.
+Alexa-Inventar-*.json
+Alexa-Loeschprotokoll-*.json
+Alexa-Inventory-*.json
+Alexa-Removal-Log-*.json
+.env
+*.log
+node_modules/
+.DS_Store
+Thumbs.db

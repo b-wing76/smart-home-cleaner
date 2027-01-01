@@ -1,0 +1,18 @@
+# Changelog
+
+## 1.3.0
+- One ASCII confirmation word, DELETE, in both languages; lowercase accepted.
+- German program-authored interface text uses ae/oe/ue/ss; real device names stay unchanged. Search accepts both umlauted and ASCII spelling.
+- Permanent, optional PayPal support link; verified-cleanup message retained.
+- Added in-app help, bilingual GitHub README, full installation/usage guide, technical privacy information and GitHub funding configuration.
+
+## 1.2.0
+- English/German interface, original application icon, voluntary PayPal support after verified cleanup.
+- Store package and preparation documents.
+
+## 1.1.0
+- Other unique smart-home appliance IDs selectable, not only SKILL_ IDs.
+- Select all visible, with protected device filtering.
+
+## 1.0.0
+- Initial local browser extension, list/filter/select/remove and verify.
