@@ -1,6 +1,6 @@
-# Release preparation — 1.3.0
+# Release preparation — 1.4.0
 
-Status: local beta, not published. User-supplied PayPal link integrated.
+Status: beta; GitHub distribution only. Not published in browser stores. User-supplied PayPal links with preset and custom amounts integrated.
 This folder contains a store-upload ZIP (manifest at its root) plus text drafts.
 
 ## Before a public release

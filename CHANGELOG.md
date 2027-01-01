@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.0
+- Voluntary PayPal support options for 3, 5 and 10 EUR, plus a custom amount, in the header, verified-cleanup message and in-app guide.
+- Updated bilingual documentation and privacy information.
+
 ## 1.3.0
 - One ASCII confirmation word, DELETE, in both languages; lowercase accepted.
 - German program-authored interface text uses ae/oe/ue/ss; real device names stay unchanged. Search accepts both umlauted and ASCII spelling.

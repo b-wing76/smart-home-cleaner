@@ -1,6 +1,6 @@
 # Installation and usage / Installation und Bedienung
 
-**Smart Home Cleaner for Alexa - 1.3.0**
+**Smart Home Cleaner for Alexa - 1.4.0**
 
 [English](#english) | [Deutsch](#deutsch)
 
@@ -16,7 +16,7 @@ An up-to-date Chromium-based Chrome or Edge browser that allows developer-mode e
 3. Manually go to `chrome://extensions/` or `edge://extensions/`.
 4. Enable Developer mode, select **Load unpacked**, then choose the extracted `extension` folder. This is the folder with `manifest.json`, not the containing project folder or archive.
 5. Find **Smart Home Cleaner for Alexa** from the extension icon and optionally pin it.
-6. Confirm that the dashboard header says version **1.3**.
+6. Confirm that the dashboard header says version **1.4**.
 
 ### Cleanup
 - Choose the region, click **Open Amazon** and sign in only on the Amazon website if required. The Amazon tab might display JSON; leave it open.
@@ -38,7 +38,7 @@ An up-to-date Chromium-based Chrome or Edge browser that allows developer-mode e
 | Update | Close the old dashboard, replace the files in the same folder, click Reload on the browser extensions page and open Cleaner again. |
 
 ### Optional support and uninstall
-The PayPal support link is visible at all times and payment is never required. A dismissible thank-you message may also appear after fully verified cleanup. The link opens PayPal only when clicked, and the payer chooses the amount there.
+The PayPal support buttons for 3, 5 and 10 EUR or another amount are visible at all times and payment is never required. A dismissible thank-you message may also appear after fully verified cleanup. The chosen link opens PayPal only when clicked; the payer confirms the payment there.
 
 To uninstall, remove the extension in the browser's extensions manager. If desired, remove the extracted project folder and your locally downloaded JSON exports. Removing the extension does not restore deleted Alexa entries.
 
@@ -54,7 +54,7 @@ Ein aktueller Chrome- oder Edge-Browser, der Erweiterungen im Entwicklermodus zu
 3. `chrome://extensions/` oder `edge://extensions/` in die Adresszeile eingeben.
 4. Entwicklermodus aktivieren, **Entpackte Erweiterung laden** / **Entpackt laden** anklicken. Den Ordner `extension` mit der Datei `manifest.json` auswaehlen, nicht die ZIP oder den uebergeordneten Projektordner.
 5. **Smart Home Cleaner for Alexa** im Erweiterungsmenue starten und bei Bedarf anheften.
-6. Im Kopfbereich des Cleaners muss Version **1.3** stehen.
+6. Im Kopfbereich des Cleaners muss Version **1.4** stehen.
 
 ### Bedienung
 - Passende Region waehlen, **Amazon oeffnen** anklicken und bei Bedarf direkt auf der Amazon-Seite anmelden. Eine JSON-Liste ist normal. Amazon-Tab offen lassen.
@@ -77,7 +77,7 @@ Ein aktueller Chrome- oder Edge-Browser, der Erweiterungen im Entwicklermodus zu
 
 ### Freiwillige Unterstuetzung / Deinstallation
 
-Der PayPal-Link ist jederzeit sichtbar. Die Nutzung bleibt kostenlos. Nach vollstaendig verifizierter Bereinigung kann zusaetzlich ein ausblendbarer Dankeshinweis erscheinen. PayPal wird nur nach eigenem Klick geoeffnet; der Betrag wird dort selbst gewaehlt.
+Die PayPal-Buttons fuer 3, 5 und 10 EUR oder einen eigenen Betrag sind jederzeit sichtbar. Die Nutzung bleibt kostenlos. Nach vollstaendig verifizierter Bereinigung kann zusaetzlich ein ausblendbarer Dankeshinweis erscheinen. PayPal wird nur nach eigenem Klick geoeffnet; die Zahlung wird dort selbst bestaetigt.
 
 Zur Deinstallation die Erweiterung in der Erweiterungsverwaltung entfernen. Den Projektordner und selbst heruntergeladene JSON-Dateien bei Bedarf ebenfalls entfernen. Eine Deinstallation stellt bereits entfernte Alexa-Geraete nicht wieder her.
 

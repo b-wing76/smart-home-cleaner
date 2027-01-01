@@ -1,4 +1,4 @@
-# Smart Home Cleaner for Alexa - Freeware terms (1.3.0)
+# Smart Home Cleaner for Alexa - Freeware terms (1.4.0)
 
 Copyright (c) 2027 Bjoern Fluegel, project maintainer, to the extent that copyright and other relevant rights exist and are held by the maintainer.
 

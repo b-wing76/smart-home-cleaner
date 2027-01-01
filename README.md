@@ -2,9 +2,9 @@
 
 ![Smart Home Cleaner icon](extension/icons/icon128.png)
 
-**Version 1.3.0 - Free, independent browser extension for reviewing and bulk-removing selected Alexa smart-home devices.**
+**Version 1.4.0 - Free, independent browser extension for reviewing and bulk-removing selected Alexa smart-home devices.**
 
-[**Download Version 1.3 / Version 1.3 herunterladen (ZIP)**](downloads/Alexa-Device-Cleaner-1.3.zip?raw=true)
+[**Download Version 1.4 / Version 1.4 herunterladen (ZIP)**](downloads/Alexa-Device-Cleaner-1.4.zip?raw=true)
 
 [English installation and usage](#english) | [Deutsch: Installation und Bedienung](#deutsch) | [Support via PayPal](https://paypal.me/bjoernfluegel)
 
@@ -73,9 +73,11 @@ Copyright (c) 2027 Bjoern Fluegel (project maintainer), to the extent rights exi
 
 All features are free. If the tool saved you time, voluntary support helps with further development.
 
-[**Support the project via PayPal / Projekt per PayPal unterstuetzen**](https://paypal.me/bjoernfluegel)
+[**3 EUR**](https://paypal.me/bjoernfluegel/3EUR) | [**5 EUR**](https://paypal.me/bjoernfluegel/5EUR) | [**10 EUR**](https://paypal.me/bjoernfluegel/10EUR) | [**Other amount / Anderer Betrag**](https://paypal.me/bjoernfluegel)
 
-The link opens PayPal only after you click it. The amount is entirely your choice. No subscription or paid features.
+Choose a suggested amount of 3, 5 or 10 EUR, or enter your own amount. PayPal opens only after your click; you confirm the payment there. No subscription or paid features.
+
+Waehle 3, 5 oder 10 EUR oder einen eigenen Betrag. Jede Zahlung bestaetigst du selbst bei PayPal.
 
 ## Privacy and testing
 

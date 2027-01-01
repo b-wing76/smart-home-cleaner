@@ -34,3 +34,11 @@
 .guide-nav a{color:var(--accent);font-weight:650}
 .guide .panel a{color:var(--accent)}
 .guide .panel a.primary{color:#fff}
+
+/* Compact support options remain visible and keyboard accessible. */
+.support-header-group{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+.support-label{font-size:12px;font-weight:650;color:#d5e7ee;margin-right:2px}
+.support-header-group .support-header{padding:6px 9px;min-height:34px}
+.support-header-group .custom-amount{background:transparent;color:#d6f5f1;border-color:#789f9f}
+.support-actions .custom-amount{color:var(--accent);background:#fff}
+@media(max-width:700px){.support-header-group{max-width:100%;gap:5px}.support-header-group .support-header{padding:5px 8px}.support-label{margin-right:0}}

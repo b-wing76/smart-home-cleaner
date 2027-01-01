@@ -1,4 +1,4 @@
-SMART HOME CLEANER FOR ALEXA - 1.3.0
+SMART HOME CLEANER FOR ALEXA - 1.4.0
 ===================================
 Copyright (c) 2027 Bjoern Fluegel | Freeware | Unabhaengiges Projekt
 
@@ -8,7 +8,7 @@ INSTALLATION
    Alternativ edge://extensions oder chrome://extensions im Browser oeffnen.
 3. Entwicklermodus aktivieren, Entpackte Erweiterung laden bzw. Entpackt laden
    anklicken und den Ordner extension mit manifest.json auswaehlen.
-4. Smart Home Cleaner for Alexa im Erweiterungsmenue starten. Version 1.3
+4. Smart Home Cleaner for Alexa im Erweiterungsmenue starten. Version 1.4
    muss oben angezeigt werden.
 
 BEDIENUNG
@@ -32,7 +32,10 @@ GitHub-Dokumentation: README.md
 Technische Datenschutzhinweise: PRIVACY.md
 Veroeffentlichungsanleitung: PUBLISHING.md
 
-NEU IN VERSION 1.3
+NEU IN VERSION 1.4
+- Freiwillige PayPal-Buttons fuer 3, 5 und 10 EUR oder einen eigenen Betrag.
+
+SEIT VERSION 1.3
 - Einheitliche Bestaetigung DELETE in Deutsch und Englisch;
   auch kleingeschriebenes delete ist zulaessig.
 - Deutsche Oberflaeche mit ae, oe, ue und ss, ohne Umlaute in den
@@ -41,7 +44,11 @@ NEU IN VERSION 1.3
 - Integrierte Hilfe, zweisprachige Installationsanleitung und Copyright.
 - Freie Nutzung entsprechend LICENSE.md, kein Abo und keine Werbung.
 
-PayPal-Unterstuetzung (freiwillig): https://paypal.me/bjoernfluegel
+PayPal-Unterstuetzung (freiwillig):
+3 EUR: https://paypal.me/bjoernfluegel/3EUR
+5 EUR: https://paypal.me/bjoernfluegel/5EUR
+10 EUR: https://paypal.me/bjoernfluegel/10EUR
+Anderer Betrag: https://paypal.me/bjoernfluegel
 Keine automatische Zahlung. Die Nutzung bleibt kostenlos.
 
 WICHTIG

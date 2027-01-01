@@ -86,7 +86,7 @@ test("UI demo, confirmation, mock Amazon preflight/delete/verify, protection",as
   assert.equal(inventory.length,2);
 });
 
-test("PayPal link is explicit, has no referrer, and has no hardcoded payment amount",()=>{
+test("PayPal options include 3, 5, 10 EUR and custom amount; each opens only on an explicit click without a referrer",()=>{
   const html=readFileSync(new URL("../extension/dashboard.html",import.meta.url),"utf8");
   assert.match(html,/id="supportPanel" hidden/);
   assert.match(html,/id="persistentSupportLink"[^>]+href="https:\/\/paypal.me\/bjoernfluegel"[^>]+target="_blank"[^>]+rel="noopener noreferrer"/);
@@ -94,5 +94,13 @@ test("PayPal link is explicit, has no referrer, and has no hardcoded payment amo
   assert.match(html,/placeholder="DELETE"/);
   assert.ok(!/[äöüÄÖÜß]/.test(html));
   assert.match(html,/id="supportLink"[^>]+href="https:\/\/paypal.me\/bjoernfluegel"[^>]+target="_blank"[^>]+rel="noopener noreferrer"/);
+  const urls = ["https://paypal.me/bjoernfluegel/3EUR","https://paypal.me/bjoernfluegel/5EUR","https://paypal.me/bjoernfluegel/10EUR","https://paypal.me/bjoernfluegel"];
+  const header=html.match(/<div class="support-header-group"[^>]*>(.*?)<\/div>/s)[1];
+  const success=html.match(/<div class="support-actions"[^>]*>(.*?)<\/div>/s)[1];
+  const guide=readFileSync(new URL("../extension/guide.html",import.meta.url),"utf8");
+  for(const section of [header,success,guide]){
+    const links=[...section.matchAll(/<a [^>]*href="(https:\/\/paypal.me\/bjoernfluegel[^"]*)"[^>]*target="_blank"[^>]*rel="noopener noreferrer"[^>]*>/g)].map(m=>m[1]);
+    assert.deepEqual(links,urls);
+  }
   assert.ok(!html.includes('<script src="https://'));
 });

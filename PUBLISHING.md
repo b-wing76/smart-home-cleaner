@@ -1,13 +1,13 @@
 # Publication guide / Veroeffentlichungsanleitung
 
-Project: Smart Home Cleaner for Alexa, version 1.3.0
+Project: Smart Home Cleaner for Alexa, version 1.4.0
 Repository: https://github.com/b-wing76/smart-home-cleaner
 
 ## GitHub
 1. Keep the public README, LICENSE.md, NOTICE.md, PRIVACY.md and INSTALLATION.md at repository root; the loadable extension resides in `extension/`.
 2. Commit source and documentation, not real device inventories, logs or credentials. The included .gitignore helps prevent committing these.
-3. For a versioned downloadable release: open the repository's Releases section, click Draft a new release, select/create the tag `v1.3.0` from the tested main branch, add the title `Smart Home Cleaner 1.3.0` and summarize the changelog.
-4. Attach the complete versioned package, e.g. `Alexa-Device-Cleaner-1.3.zip`, then review and publish. Mark as prerelease if the broader beta testing is not completed.
+3. For a versioned downloadable release: open the repository's Releases section, click Draft a new release, select/create the tag `v1.4.0` from the tested main branch, add the title `Smart Home Cleaner 1.4.0` and summarize the changelog.
+4. Attach the complete versioned package, e.g. `Alexa-Device-Cleaner-1.4.zip`, then review and publish. Mark as prerelease if the broader beta testing is not completed.
 5. Confirm that GitHub displays the README and the installation instructions correctly. The public source archive via Code > Download ZIP is also installable using the `extension/` folder.
 6. GitHub funding configuration is included in `.github/FUNDING.yml`. If needed, enable the repository's sponsor button in its settings and check that the link is correct.
 
@@ -22,7 +22,7 @@ Repository: https://github.com/b-wing76/smart-home-cleaner
 
 ## Deutsch
 1. Die Dateien README.md, INSTALLATION.md, LICENSE.md, NOTICE.md und PRIVACY.md bilden die oeffentliche Projekt-Dokumentation. Die Erweiterung liegt in `extension/`.
-2. Oeffentliche GitHub-Releases ueber Releases > Draft a new release anlegen. Tag `v1.3.0`, getesteten main-Stand und Titel angeben. Das vollstaendige Versions-ZIP als Download anhaengen.
+2. Oeffentliche GitHub-Releases ueber Releases > Draft a new release anlegen. Tag `v1.4.0`, getesteten main-Stand und Titel angeben. Das vollstaendige Versions-ZIP als Download anhaengen.
 3. Wenn die Beta-Tests noch nicht abgeschlossen sind, als Vorabversion kennzeichnen.
 4. GitHub-Funding ist konfiguriert; gegebenenfalls den Sponsor-Button in den Repository-Einstellungen aktivieren.
 5. Fuer Chrome und Edge separate Entwicklerkonten und Store-Pruefung nutzen. Datenschutzangaben, Kontaktinformationen, Amazon-Bedingungen und Markenrechte vor Einreichung pruefen. Das Store-ZIP muss manifest.json direkt auf oberster Ebene enthalten.

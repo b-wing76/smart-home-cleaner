@@ -1,4 +1,4 @@
-# Smart Home Cleaner for Alexa · v1.3
+# Smart Home Cleaner for Alexa · v1.4
 Draft store listing (not published)
 
 ## English
@@ -11,7 +11,7 @@ A cleaner way to manage stale Alexa smart-home entries. Load your inventory, use
 - Confirmation before removal and verification afterwards.
 - Reference inventory and removal log exports.
 - Demo mode and English/German interfaces.
-- Fully free; optional PayPal support available at any time.
+- Fully free; optional PayPal support (3, 5 or 10 EUR, or a custom amount) available at any time.
 
 Your device data and authentication information are not sent to the developer. The extension contacts the selected Amazon origin for its core functionality. No advertising or analytics. PayPal opens only if you choose to click the voluntary support link.
 
@@ -27,7 +27,7 @@ Alte Alexa-Geraete uebersichtlich verwalten: Geraeteliste laden, nach Status und
 - Bestaetigung und Kontrolle der Entfernung.
 - Inventar- und Protokollexport zur Referenz.
 - Demomodus, Deutsch und Englisch.
-- Kostenlos; freiwillige, jederzeit verfuegbare PayPal-Unterstuetzung.
+- Kostenlos; freiwillige, jederzeit verfuegbare PayPal-Unterstuetzung (3, 5 oder 10 EUR oder eigener Betrag).
 
 Keine Uebermittlung von Geraete- oder Anmeldedaten an den Entwickler. Fuer die Kernfunktion wird die gewaehlte Amazon-Domain verwendet. Keine Werbe- oder Analysefunktionen. PayPal oeffnet sich ausschliesslich nach eigenem Klick.
 
