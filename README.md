@@ -1,18 +1,68 @@
-# Smart Home Cleaner for Alexa
+# Smart Home Cleaner for Alexa – Alexa-Geräte löschen und aufräumen
 
 ![Smart Home Cleaner icon](extension/icons/icon128.png)
 
-**Version 1.5.0 - Free, independent browser extension for reviewing and bulk-removing selected Alexa smart-home devices.**
+**Kostenlose Browser-Erweiterung für Chrome und Edge, um alte, doppelte, nicht erreichbare oder nicht mehr benötigte Alexa-Geräte gesammelt zu prüfen und zu entfernen.**
 
-[**Download Version 1.5 / Version 1.5 herunterladen (ZIP)**](downloads/Alexa-Device-Cleaner-1.5.zip?raw=true)
+Reagiert ein Alexa-Gerät nicht mehr, lässt es sich in der Alexa-App nicht entfernen oder tauchen nach einem Wechsel deiner Smart-Home-Integration alte Geräte auf? Mit Smart Home Cleaner kannst du die Geräteliste deines eigenen berechtigten Amazon-Kontos durchsuchen, mehrere Einträge auswählen und nach einer ausdrücklichen Bestätigung löschen. Auch andere Smart-Home-IDs als reine Skill-Geräte können zur Auswahl stehen; geschützte Einträge bleiben gesperrt.
 
-Please use version 1.5; older archives do not include the updated legal and licence notices. / Bitte Version 1.5 verwenden; aeltere Pakete enthalten die neuen Rechts- und Lizenzhinweise noch nicht.
+**Free Alexa device cleanup tool:** review and batch-remove unwanted or unreachable smart-home devices using your own authorized Amazon account. No subscription or paid features.
 
-[English installation and usage](#english) | [Deutsch: Installation und Bedienung](#deutsch) | [Support via PayPal](https://paypal.me/bjoernfluegel)
+**Version 1.5.0 | Kostenlos / Free | Deutsch & English | Chrome & Edge**
 
+[**Version 1.5 herunterladen / Download (ZIP)**](downloads/Alexa-Device-Cleaner-1.5.zip?raw=true)
+
+Bitte Version 1.5 verwenden; ältere Pakete enthalten die neuen Rechts- und Lizenzhinweise noch nicht. / Please use version 1.5; older archives do not include the updated legal and licence notices.
+
+[Deutsche Anleitung](#deutsch--alexa-geräte-löschen-und-entfernen) | [English instructions](#english--alexa-device-cleanup-and-bulk-removal) | [FAQ](#häufige-fragen) | [Rechtliches / Legal](LEGAL.md)
+
+> Unabhängiges, inoffizielles Tool, nicht von Amazon unterstützt. Es nutzt interne, nicht dokumentierte Amazon-Schnittstellen. Eine Freigabe durch Amazon wurde nicht festgestellt; sie können sich ändern. Entfernen ist im Tool nicht rückgängig zu machen und kann Gruppen oder Routinen beeinflussen. Ausschließlich privat für dein eigenes berechtigtes Konto verwenden und die geltenden Bedingungen beachten.
+>
 > Unofficial tool, not affiliated with or supported by Amazon. It uses undocumented Amazon interfaces and may stop working if Amazon changes them. Removing devices is irreversible through this tool and may affect groups/routines. Use only with your own authorized account.
 
-## English
+## Deutsch – Alexa-Geräte löschen und entfernen
+
+### Funktionen
+- Geraetesuche, Statusfilter und Hinweise auf doppelte Namen.
+- Einzel- und Mehrfachauswahl mit Vorschau und Bestaetigung per `DELETE`.
+- Vorabpruefung, geschuetzte Eintraege und Kontrolle nach dem Entfernen.
+- Inventar- und Loeschprotokoll-Export zur Referenz.
+- Demo, Deutsch und Englisch, integrierte Hilfe.
+- Kostenlos, kein Abo, keine Telemetrie, kein Entwickler-Server. Freiwillige PayPal-Unterstuetzung.
+
+### Installation (Chrome / Edge)
+1. [Version 1.5 herunterladen (ZIP)](downloads/Alexa-Device-Cleaner-1.5.zip?raw=true).
+2. ZIP vollstaendig in einen dauerhaft genutzten Ordner entpacken.
+3. `chrome://extensions` oder `edge://extensions` im Browser oeffnen. Windows-Nutzer koennen alternativ `Setup_Chrome.bat` oder `Setup_Edge.bat` verwenden.
+4. Entwicklermodus aktivieren, **Entpackte Erweiterung laden** / **Entpackt laden** und den Ordner **extension** mit `manifest.json` auswaehlen.
+5. Smart Home Cleaner for Alexa im Erweiterungsmenue starten und bei Bedarf anheften.
+
+### Anleitung: Mehrere Alexa-Geräte gleichzeitig löschen
+1. Passende Amazon-Region waehlen, **Amazon oeffnen** und bei Bedarf direkt bei Amazon anmelden.
+2. Amazon-Tab offen lassen und im Cleaner auf **Geraete laden** klicken.
+3. Geraete filtern und markieren. Bei Bedarf **Alle Geraete** anzeigen. Geschuetzte Eintraege sind nicht auswaehlbar.
+4. **Auswahl pruefen & entfernen**, die Vorschau kontrollieren, `DELETE` eingeben und erst dann bestaetigen.
+5. Loeschprotokoll pruefen und Alexa-App aktualisieren. Ein Geraet kann wieder auftauchen, wenn die urspruengliche Integration es erneut meldet.
+
+**Ausführliche Anleitung und Hilfe:** [INSTALLATION.md](INSTALLATION.md).
+
+> Unabhaengige, inoffizielle Software, nicht von Amazon unterstuetzt. Interne Schnittstellen koennen sich jederzeit aendern. Das Entfernen kann Gruppen und Routinen beeintraechtigen und ist im Tool nicht rueckgaengig zu machen. Nur fuer eigene, berechtigte Konten nutzen.
+
+## Häufige Fragen
+
+### Wie kann ich mehrere Alexa-Geräte gleichzeitig löschen?
+Mit Smart Home Cleaner kannst du zunächst deine Geräteliste laden, nicht erreichbare Geräte filtern und mehrere geeignete Einträge auswählen. Die Vorschau zeigt die Auswahl. Erst nach Eingabe von `DELETE` und der Bestätigung wird die Entfernung versucht. Anschließend prüft das Tool, welche Einträge nicht mehr gelistet werden.
+
+### Was mache ich, wenn ein Alexa-Gerät nicht reagiert oder sich nicht löschen lässt?
+Prüfe zunächst, ob das Gerät wirklich nicht mehr benötigt wird. Der Statusfilter zeigt nicht erreichbare Geräte an. Bei unbekanntem Status sowie geschützten oder mehrdeutigen Einträgen ist besondere Vorsicht geboten. Eine erfolgreiche Entfernung kann nicht garantiert werden.
+
+### Warum tauchen alte oder doppelte Alexa-Geräte wieder auf?
+Wenn ein verknüpfter Smart-Home-Skill oder eine Integration das Gerät weiterhin meldet, kann Alexa es erneut erkennen. Das kann beispielsweise bei einer geänderten Loxone- oder Home-Assistant-Konfiguration vorkommen. Prüfe deshalb auch die ursprüngliche Integration. Smart Home Cleaner ist kein offizielles Loxone- oder Home-Assistant-Plugin.
+
+### Ist Smart Home Cleaner kostenlos und muss ich mein Amazon-Passwort eingeben?
+Alle Funktionen sind kostenlos. Die Anmeldung findet direkt bei Amazon statt; das Tool verwendet die bestehende Browser-Sitzung und übermittelt keine Amazon-Zugangsdaten an den Entwickler. Freiwillige PayPal-Unterstützung ist optional. Die Demo funktioniert mit fiktiven Geräten ohne echte Amazon-Anfragen.
+
+## English – Alexa device cleanup and bulk removal
 
 ### Features
 - Search, reachability filters and duplicate-name hints.
@@ -24,8 +74,8 @@ Please use version 1.5; older archives do not include the updated legal and lice
 
 ### Install (Chrome / Edge)
 
-1. Download the project ZIP from GitHub using **Code > Download ZIP**, or use the versioned download if a release is available.
-2. Extract the entire ZIP into a permanent folder.
+1. Download the [current version 1.5 ZIP](downloads/Alexa-Device-Cleaner-1.5.zip?raw=true) and extract it, or use **Code > Download ZIP**.
+2. Keep the extracted folder in a permanent location.
 3. Open `chrome://extensions` in Chrome or `edge://extensions` in Edge. Windows users can optionally run the corresponding `Setup_*.bat`.
 4. Enable **Developer mode**, click **Load unpacked** and select the **extension** folder containing `manifest.json`.
 5. Launch Smart Home Cleaner for Alexa from the extensions menu. You can pin the extension.
@@ -38,34 +88,6 @@ Please use version 1.5; older archives do not include the updated legal and lice
 5. Read the removal log and refresh the Alexa mobile app. Absence from the verification list does not guarantee permanent removal if a source integration can announce the device again.
 
 **Detailed installation guide, update instructions and troubleshooting:** [INSTALLATION.md](INSTALLATION.md).
-
-## Deutsch
-
-### Funktionen
-- Geraetesuche, Statusfilter und Hinweise auf doppelte Namen.
-- Einzel- und Mehrfachauswahl mit Vorschau und Bestaetigung per `DELETE`.
-- Vorabpruefung, geschuetzte Eintraege und Kontrolle nach dem Entfernen.
-- Inventar- und Loeschprotokoll-Export zur Referenz.
-- Demo, Deutsch und Englisch, integrierte Hilfe.
-- Kostenlos, kein Abo, keine Telemetrie, kein Entwickler-Server. Freiwillige PayPal-Unterstuetzung.
-
-### Installation (Chrome / Edge)
-1. ZIP von GitHub herunterladen: **Code > Download ZIP** oder eine vorhandene Versionsdatei unter Releases.
-2. ZIP vollstaendig in einen dauerhaft genutzten Ordner entpacken.
-3. `chrome://extensions` oder `edge://extensions` im Browser oeffnen. Windows-Nutzer koennen alternativ `Setup_Chrome.bat` oder `Setup_Edge.bat` verwenden.
-4. Entwicklermodus aktivieren, **Entpackte Erweiterung laden** / **Entpackt laden** und den Ordner **extension** mit `manifest.json` auswaehlen.
-5. Smart Home Cleaner for Alexa im Erweiterungsmenue starten und bei Bedarf anheften.
-
-### Bedienung
-1. Passende Amazon-Region waehlen, **Amazon oeffnen** und bei Bedarf direkt bei Amazon anmelden.
-2. Amazon-Tab offen lassen und im Cleaner auf **Geraete laden** klicken.
-3. Geraete filtern und markieren. Bei Bedarf **Alle Geraete** anzeigen. Geschuetzte Eintraege sind nicht auswaehlbar.
-4. **Auswahl pruefen & entfernen**, die Vorschau kontrollieren, `DELETE` eingeben und erst dann bestaetigen.
-5. Loeschprotokoll pruefen und Alexa-App aktualisieren. Ein Geraet kann wieder auftauchen, wenn die urspruengliche Integration es erneut meldet.
-
-**Ausfuehrliche Anleitung und Hilfe:** [INSTALLATION.md](INSTALLATION.md).
-
-> Unabhaengige, inoffizielle Software, nicht von Amazon unterstuetzt. Interne Schnittstellen koennen sich jederzeit aendern. Das Entfernen kann Gruppen und Routinen beeintraechtigen und ist im Tool nicht rueckgaengig zu machen. Nur fuer eigene, berechtigte Konten nutzen.
 
 ## License / Lizenz
 
