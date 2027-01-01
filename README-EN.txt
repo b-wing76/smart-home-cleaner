@@ -1,4 +1,4 @@
-SMART HOME CLEANER FOR ALEXA - 1.4.0
+SMART HOME CLEANER FOR ALEXA - 1.5.0
 ===================================
 Copyright (c) 2027 Bjoern Fluegel | Source-available freeware
 
@@ -9,7 +9,7 @@ INSTALL
 3. Enable Developer mode, select Load unpacked and select the extension folder
    containing manifest.json.
 4. Launch Smart Home Cleaner for Alexa from the extensions menu. The header
-   must show version 1.4.
+   must show version 1.5.
 
 USE
 1. Choose the correct region, click Open Amazon and sign in directly on Amazon
@@ -28,10 +28,16 @@ HELP
 Click Help / Install at the top of the Cleaner.
 Full bilingual instructions: INSTALLATION.md
 Project documentation: README.md
-Technical privacy information: PRIVACY.md
+Privacy information: PRIVACY.md
+Legal and contact: LEGAL.md
+Third-party licences: NOTICE.md
 Publication instructions: PUBLISHING.md
 
-NEW IN 1.4
+NEW IN 1.5
+- Added legal, third-party licence, privacy and contact information.
+- Voluntary support, not a charitable donation.
+
+SINCE 1.4
 - Optional PayPal buttons for 3, 5 and 10 EUR, or a custom amount.
 
 SINCE 1.3

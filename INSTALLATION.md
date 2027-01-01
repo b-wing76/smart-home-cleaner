@@ -1,6 +1,8 @@
 # Installation and usage / Installation und Bedienung
 
-**Smart Home Cleaner for Alexa - 1.4.0**
+**Smart Home Cleaner for Alexa - 1.5.0**
+
+Legal, provider contact, third-party licences and data handling / Rechtliches, Anbieter, Drittlizenzen und Datenschutz: [LEGAL.md](LEGAL.md) | [NOTICE.md](NOTICE.md) | [PRIVACY.md](PRIVACY.md).
 
 [English](#english) | [Deutsch](#deutsch)
 
@@ -16,7 +18,7 @@ An up-to-date Chromium-based Chrome or Edge browser that allows developer-mode e
 3. Manually go to `chrome://extensions/` or `edge://extensions/`.
 4. Enable Developer mode, select **Load unpacked**, then choose the extracted `extension` folder. This is the folder with `manifest.json`, not the containing project folder or archive.
 5. Find **Smart Home Cleaner for Alexa** from the extension icon and optionally pin it.
-6. Confirm that the dashboard header says version **1.4**.
+6. Confirm that the dashboard header says version **1.5**.
 
 ### Cleanup
 - Choose the region, click **Open Amazon** and sign in only on the Amazon website if required. The Amazon tab might display JSON; leave it open.
@@ -54,7 +56,7 @@ Ein aktueller Chrome- oder Edge-Browser, der Erweiterungen im Entwicklermodus zu
 3. `chrome://extensions/` oder `edge://extensions/` in die Adresszeile eingeben.
 4. Entwicklermodus aktivieren, **Entpackte Erweiterung laden** / **Entpackt laden** anklicken. Den Ordner `extension` mit der Datei `manifest.json` auswaehlen, nicht die ZIP oder den uebergeordneten Projektordner.
 5. **Smart Home Cleaner for Alexa** im Erweiterungsmenue starten und bei Bedarf anheften.
-6. Im Kopfbereich des Cleaners muss Version **1.4** stehen.
+6. Im Kopfbereich des Cleaners muss Version **1.5** stehen.
 
 ### Bedienung
 - Passende Region waehlen, **Amazon oeffnen** anklicken und bei Bedarf direkt auf der Amazon-Seite anmelden. Eine JSON-Liste ist normal. Amazon-Tab offen lassen.

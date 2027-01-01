@@ -20,11 +20,14 @@ const item=(id,name,status,mfr="Loxone")=>({friendlyName:name,legacyAppliance:{a
 let inventory=[item("SKILL_a#x","Alt 1","UNREACHABLE"),item("AAA_other-id","Alt 2","UNREACHABLE"),item("native","Echo","UNREACHABLE","Amazon"),item("SKILL_live","Aktiv","REACHABLE")];
 const deletes=[];
 let deleteMode="noop";
-globalThis.document={getElementById:$,createElement:t=>new Element(t),cookie:"csrf=TEST_ONLY",querySelectorAll:()=>[],documentElement:{lang:"de"}};
+globalThis.document={getElementById:$,createElement:t=>new Element(t),cookie:"notcsrf=OTHER; csrf=TEST_ONLY=; session=SECRET_NOT_FOR_HEADERS",querySelectorAll:()=>[],documentElement:{lang:"de"}};
 globalThis.location={origin:"https://alexa.amazon.de"};
 globalThis.fetch=async (path,options)=>{
   assert.equal(options.credentials,"same-origin");
-  assert.equal(options.headers.csrf,"TEST_ONLY");
+  assert.equal(options.headers.csrf,"TEST_ONLY=");
+  assert.equal(options.headers["anti-csrftoken-a2z"],"TEST_ONLY=");
+  assert.ok(!JSON.stringify(options.headers).includes("SECRET_NOT_FOR_HEADERS"));
+  assert.ok(!JSON.stringify(options.headers).includes("OTHER"));
   if(path==="/nexus/v1/graphql"&&options.method==="POST")return {status:200,ok:true,json:async()=>({data:{endpoints:{items:structuredClone(inventory)}}})};
   if(path.startsWith("/api/phoenix/appliance/")&&options.method==="DELETE"){
     const id=decodeURIComponent(path.split("/api/phoenix/appliance/")[1]);deletes.push(id);if(deleteMode==="success")inventory=inventory.filter(x=>x.legacyAppliance.applianceId!==id);
@@ -103,4 +106,24 @@ test("PayPal options include 3, 5, 10 EUR and custom amount; each opens only on 
     assert.deepEqual(links,urls);
   }
   assert.ok(!html.includes('<script src="https://'));
+});
+
+test("legal information and third-party notices are packaged and linked without a fake imprint",()=>{
+  const read=p=>readFileSync(new URL("../"+p,import.meta.url),"utf8");
+  for(const name of ["dashboard","guide"]){
+    assert.match(read("extension/"+name+".html"),/href="legal.html"/);
+  }
+  const legal=read("extension/legal.html");
+  assert.match(legal,/Bjoern Fluegel/);
+  assert.match(legal,/https:\/\/github.com\/b-wing76/);
+  assert.match(legal,/kein als vollstaendig ausgewiesenes Impressum/);
+  assert.ok(!/[äöüÄÖÜß]/.test(legal));
+  for(const [name,owner] of [["VikiCore","VikiCore"],["EGulinsky","Eugen Gulinsky"]]){
+    const path="third-party-licenses/"+name+"-MIT.txt";
+    assert.ok(legal.includes(path));
+    const licence=read("extension/"+path);
+    assert.match(licence,/MIT License/);
+    assert.ok(licence.includes("Copyright (c) 2026 "+owner));
+    assert.match(licence,/permission notice shall be included/);
+  }
 });

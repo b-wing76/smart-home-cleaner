@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.0
+- Added separate full MIT notices for two technical references, clearly distinguishing their rights from the project freeware terms.
+- Reviewed the community-source overlap; rewrote cookie parsing and assembled GraphQL selection sets from required field names.
+- Introduced bilingual in-app legal information, provider contact, privacy disclosures, trademark and Amazon-service risks.
+- Clarified optional PayPal support and outstanding legal/contact checks; no changes to payment tiers or device-selection workflow.
+
 ## 1.4.0
 - Voluntary PayPal support options for 3, 5 and 10 EUR, plus a custom amount, in the header, verified-cleanup message and in-app guide.
 - Updated bilingual documentation and privacy information.

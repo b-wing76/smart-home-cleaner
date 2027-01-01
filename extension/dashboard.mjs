@@ -58,7 +58,13 @@ async function amazonRequest({host,method,path,query}){
   if(method==="DELETE" && !path.startsWith("/api/phoenix/appliance/"))return {error:"Unzulaessiges Loeschziel."};
   try{
     const headers={"Accept":"application/json","Content-Type":"application/json"};
-    const token=document.cookie.match(/(?:^|;\s*)csrf=([^;]+)/)?.[1];
+    let token="";
+    for(const entry of document.cookie.split(";")){
+      const separator=entry.indexOf("=");
+      if(separator<0 || entry.slice(0,separator).trim()!=="csrf")continue;
+      token=entry.slice(separator+1).trim();
+      break;
+    }
     if(token){headers.csrf=token;headers["anti-csrftoken-a2z"]=token;}
     const r=await fetch(path,{method,headers,credentials:"same-origin",cache:"no-store",redirect:"error",signal:AbortSignal.timeout(20000),...(query?{body:JSON.stringify({query})}:{})});
     if(method==="DELETE")return {status:r.status,ok:r.ok};

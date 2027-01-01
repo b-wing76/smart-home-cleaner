@@ -9,12 +9,22 @@ const key = s => str(s).trim().toLocaleLowerCase("de");
 // Permit searching actual umlauted device names from an international keyboard.
 const searchKey = s => key(s).replace(/\u00e4/g,"ae").replace(/\u00f6/g,"oe").replace(/\u00fc/g,"ue").replace(/\u00df/g,"ss");
 export const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+// These selection sets express the device fields required by this application.
+// A narrower selection is attempted only when the server does not expose a field.
+function deviceSelection(legacyFields, withReachability) {
+  const legacy = ["applianceId", ...legacyFields].join(" ");
+  const parts = ["friendlyName", `legacyAppliance { ${legacy} }`];
+  if(withReachability) {
+    parts.push("features { name properties { ... on Reachability { reachabilityStatusValue } } }");
+  }
+  return `{ endpoints { items { ${parts.join(" ")} } } }`;
+}
 export const queries = [
-  "{ endpoints { items { friendlyName legacyAppliance { applianceId manufacturerName connectedVia applianceNetworkState } features { name properties { ... on Reachability { reachabilityStatusValue } } } } } }",
-  "{ endpoints { items { friendlyName legacyAppliance { applianceId manufacturerName } features { name properties { ... on Reachability { reachabilityStatusValue } } } } } }",
-  "{ endpoints { items { friendlyName legacyAppliance { applianceId } features { name properties { ... on Reachability { reachabilityStatusValue } } } } } }",
-  "{ endpoints { items { friendlyName legacyAppliance { applianceId manufacturerName applianceNetworkState } } } }",
-  "{ endpoints { items { friendlyName legacyAppliance { applianceId } } } }"
+  deviceSelection(["manufacturerName", "connectedVia", "applianceNetworkState"], true),
+  deviceSelection(["manufacturerName"], true),
+  deviceSelection([], true),
+  deviceSelection(["manufacturerName", "applianceNetworkState"], false),
+  deviceSelection([], false)
 ];
 export function normalize(items) {
   if (!Array.isArray(items)) throw Error("Keine gueltige Geraeteliste erhalten.");

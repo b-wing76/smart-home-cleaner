@@ -2,9 +2,11 @@
 
 ![Smart Home Cleaner icon](extension/icons/icon128.png)
 
-**Version 1.4.0 - Free, independent browser extension for reviewing and bulk-removing selected Alexa smart-home devices.**
+**Version 1.5.0 - Free, independent browser extension for reviewing and bulk-removing selected Alexa smart-home devices.**
 
-[**Download Version 1.4 / Version 1.4 herunterladen (ZIP)**](downloads/Alexa-Device-Cleaner-1.4.zip?raw=true)
+[**Download Version 1.5 / Version 1.5 herunterladen (ZIP)**](downloads/Alexa-Device-Cleaner-1.5.zip?raw=true)
+
+Please use version 1.5; older archives do not include the updated legal and licence notices. / Bitte Version 1.5 verwenden; aeltere Pakete enthalten die neuen Rechts- und Lizenzhinweise noch nicht.
 
 [English installation and usage](#english) | [Deutsch: Installation und Bedienung](#deutsch) | [Support via PayPal](https://paypal.me/bjoernfluegel)
 
@@ -67,7 +69,7 @@
 
 ## License / Lizenz
 
-Copyright (c) 2027 Bjoern Fluegel (project maintainer), to the extent rights exist and are held by the maintainer. Freeware: free use is permitted; redistribution, resale and separate republication are not generally licensed. This is source-available freeware, **not an open-source license**. Applicable law and rights under GitHub's terms remain unaffected. See [LICENSE.md](LICENSE.md) and [NOTICE.md](NOTICE.md).
+Copyright (c) 2027 Bjoern Fluegel (project maintainer), to the extent rights exist and are held by the maintainer. Freeware: free use is permitted; redistribution, resale and separate republication are not generally licensed. This is source-available freeware, **not an open-source license**. Applicable law and rights under GitHub's terms remain unaffected. See [LICENSE.md](LICENSE.md), [NOTICE.md](NOTICE.md), and the [third-party MIT licence texts](extension/third-party-licenses/). Separate rights in third-party material remain unchanged.
 
 ## Support / Unterstuetzung
 
@@ -75,13 +77,15 @@ All features are free. If the tool saved you time, voluntary support helps with 
 
 [**3 EUR**](https://paypal.me/bjoernfluegel/3EUR) | [**5 EUR**](https://paypal.me/bjoernfluegel/5EUR) | [**10 EUR**](https://paypal.me/bjoernfluegel/10EUR) | [**Other amount / Anderer Betrag**](https://paypal.me/bjoernfluegel)
 
-Choose a suggested amount of 3, 5 or 10 EUR, or enter your own amount. PayPal opens only after your click; you confirm the payment there. No subscription or paid features.
+Choose a suggested amount of 3, 5 or 10 EUR, or enter your own amount. PayPal opens only after your click; you confirm the payment there. No subscription or paid features. This is voluntary support for an independent personal software project, not a charitable donation; no tax-deductible donation receipt is offered.
 
-Waehle 3, 5 oder 10 EUR oder einen eigenen Betrag. Jede Zahlung bestaetigst du selbst bei PayPal.
+Waehle 3, 5 oder 10 EUR oder einen eigenen Betrag. Jede Zahlung bestaetigst du selbst bei PayPal. Freiwillige Unterstuetzung, keine gemeinnuetzige Spende; es wird keine steuerlich absetzbare Spendenbescheinigung angeboten.
 
 ## Privacy and testing
 
-- [Technical privacy information](PRIVACY.md)
+- [Legal information, provider and contact / Rechtliches und Kontakt](LEGAL.md)
+- [Privacy information / Datenschutz](PRIVACY.md)
+- [Third-party notices / Drittanbieterhinweise](NOTICE.md)
 - [Installation and troubleshooting](INSTALLATION.md)
 - Run the completely local simulated tests with Node.js 20+:
   `node --test tests/*.test.mjs`
@@ -89,11 +93,11 @@ Waehle 3, 5 oder 10 EUR oder einen eigenen Betrag. Jede Zahlung bestaetigst du s
 These tests do not connect to real Amazon or PayPal accounts.
 
 Maintainer resources: [Publishing guide](PUBLISHING.md).
-The project is a local beta; compatibility is not guaranteed.
+The project is a publicly available beta; compatibility and Amazon permission are not guaranteed. Use only for personal, non-commercial management of your own authorized account, where permitted by applicable terms. Do not circumvent access restrictions.
 
 ## Technical background
 
-This independent implementation is based on publicly documented observations of the relevant Alexa API paths, with no external scripts or dependencies at runtime:
+This independent implementation is based on publicly documented observations of the relevant Alexa API paths, with no external scripts or dependencies at runtime; see NOTICE.md for source-specific attribution and licence details:
 
 - [alexa-ghost-device-cleanup](https://github.com/VikiCore/alexa-ghost-device-cleanup)
 - [AlexaDeviceManager notes](https://github.com/EGulinsky/AlexaDeviceManager/blob/main/NOTES.md)
